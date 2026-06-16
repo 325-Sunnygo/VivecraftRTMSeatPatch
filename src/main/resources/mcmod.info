@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "vrcraftrtmseat",
+    "name": "Vivecraft RTM Seat Patch",
+    "description": "Vivecraft(VRクラフト) 1.7.10 で RTM/KaizPatchX の乗り物に乗ったときの視点を直すパッチMOD。(1)車両中心へのワープを座席へ補正 (2)カーブで座席を円弧上に再構築して追従遅れを解消 (3)E259等の高運転台で目線の高さを座席に合わせる (4)カーブで進行方向(正面)へ視界を追従させる。クライアント専用。",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": [
+      "325"
+    ],
+    "credits": "Vivecraft(jrbudda), KaizPatchX(Kai-Z-JP), RTM(ngt5479)",
+    "requiredMods": [
+      "Forge"
+    ],
+    "parent": "",
+    "dependencies": []
+  }
+]
